@@ -1,0 +1,60 @@
+name: Bug report
+description: Something in relay does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please [search existing issues](https://github.com/relayappdev/feedback/issues) first.
+
+        **Issues are public.** Remove passwords, tokens, license keys, private paths and other personal information from screenshots and log excerpts. Crash reports and anything private are better sent by email to **support@relay-app.dev** (in relay: Help › Report a Problem…).
+
+        Reports in English or German are welcome.
+
+  - type: input
+    id: version
+    attributes:
+      label: relay version
+      description: In the menu bar, Relay › About Relay
+      placeholder: e.g. 1.2.0 (123)
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: e.g. macOS 26.1, Apple silicon
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or log excerpts
+      description: Optional. With personal information and secrets removed.

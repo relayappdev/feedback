@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an idea or improvement for relay
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your idea. Please [search existing issues](https://github.com/relayappdev/feedback/issues) first, someone may have asked already.
+
+        Requests in English or German are welcome.
+
+  - type: textarea
+    id: task
+    attributes:
+      label: What do you want to accomplish?
+      description: The task, not the solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: obstacle
+    attributes:
+      label: What gets in the way today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Your current workaround
+      description: Optional.
